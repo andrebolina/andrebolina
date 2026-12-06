@@ -1,8 +1,9 @@
 ## Hello 🌎,
 
-*I'm André Bolina, a Senior Product Engineer and Full-stack Developer with 11+ years of experience.*
+*I'm André <a href='https://bolina.dev/'>Bolina</a>, with 12+ years building products end-to-end, from a solo SaaS to an AI fintech.*
 
 ###### Latest release:
-- 🚀 I've been working at <a href='https://www.linkedin.com/company/origin-financialsf'>Origin</a>, your personal AI financial advisor, since Feb 2022.
-- 🏗️ I'm currently building <a href='https://peerhub.dev'>PeerHub</a>, an open-source developer review platform — help <a href='https://github.com/peerhub-org/peerhub'>build it</a>.
-- 🏁 I founded and fully developed <a href='https://www.linkedin.com/company/sondify'>Sondify</a>, a solo SaaS that served 460+ clients and monitored 2,600+ stores (2014-2026).
+- 🔎 **I'm open to new opportunities, let's <a href='https://www.linkedin.com/in/andrebolina/'>connect</a>.**
+- 🚀 I worked at <a href='https://www.linkedin.com/company/origin-financialsf'>Origin</a>, an AI-powered, all-in-one financial platform, for nearly 5 years *(Feb 22 - Nov 26)*.
+- 🏗️ I'm currently building <a href='https://peerhub.dev'>PeerHub</a>, an open-source developer review platform, and you're welcome to help <a href='https://github.com/peerhub-org/peerhub'>build it</a>.
+- 🏁 I bootstrapped <a href='https://www.linkedin.com/company/sondify'>Sondify</a>, a solo SaaS that served 460+ clients and monitored 2,600+ stores over 11 years *(Aug 14 - Jan 26)*.
