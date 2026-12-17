@@ -10,4 +10,4 @@ _I'm [Andre Bolina](https://bolina.dev/), a Senior Software Engineer with 12+ ye
 * 🛠️ I created [PeerHub](https://peerhub.dev/), an open-source developer reputation platform. [Contributions are welcome](https://github.com/peerhub-org/peerhub).
 * 🚀 I bootstrapped [Sondify](https://www.linkedin.com/company/sondify), a solo SaaS that served 460+ clients and monitored 2,600+ stores over 11 years.
 
-Stack: Python · C# · TypeScript · React · Node.js · .NET · FastAPI · Django
+Stack: C# · Python · TypeScript · React · Node.js · .NET · FastAPI · Django
